@@ -1,0 +1,6 @@
+[2026-05-10 17:08:20] [INFO ] Register01_Verify_Valid_Register - Starting before suite -initialize extent report
+[2026-05-10 17:08:20] [INFO ] TestListener - onStart
+[2026-05-10 17:08:20] [INFO ] Register01_Verify_Valid_Register - Starting before class - initialize webdriver
+[2026-05-10 17:08:21] [INFO ] Register01_Verify_Valid_Register - Starting before method -create test extent report
+[2026-05-10 17:08:21] [INFO ] TestListener - onTestStart
+[2026-05-10 17:08:21] [INFO ] Register01_Verify_Valid_Register - Bước 1: mở trình duyệt và truy cập vào trang Demo1
